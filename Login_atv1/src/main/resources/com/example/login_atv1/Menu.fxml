@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: DarkSlateGray;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Pane layoutX="27.0" layoutY="23.0" opacity="0.6" prefHeight="351.0" prefWidth="549.0" style="-fx-background-color: white; -fx-background-radius: 15;" />
+      <Label layoutX="36.0" layoutY="31.0" prefHeight="29.0" prefWidth="184.0" text="Menu Principal">
+         <font>
+            <Font name="System Bold" size="25.0" />
+         </font>
+      </Label>
+      <Button layoutX="62.0" layoutY="84.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="131.0" style="-fx-background-color: transparent; -fx-border-color: #000000;" text="Cadastro de clientes">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button layoutX="61.0" layoutY="159.0" mnemonicParsing="false" style="-fx-background-color: transparent; -fx-border-color: #000000;" text="Cadastro de produtos">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button layoutX="61.0" layoutY="238.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="131.0" style="-fx-background-color: transparent; -fx-border-color: #000000;" text="Relatórios">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button layoutX="61.0" layoutY="316.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="131.0" style="-fx-background-color: transparent; -fx-border-color: #000000;" text="Nova venda">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button layoutX="414.0" layoutY="316.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="131.0" style="-fx-background-color: transparent; -fx-border-color: #000000;" text="Sair">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <ImageView fitHeight="36.0" fitWidth="29.0" layoutX="539.0" layoutY="27.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../../images/foto.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+   </children>
+</Pane>

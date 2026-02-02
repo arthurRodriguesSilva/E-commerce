@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: DarkSlateGray;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Pane layoutX="138.0" layoutY="91.0" prefHeight="218.0" prefWidth="325.0" style="-fx-background-color: white;">
+         <children>
+            <ImageView fitHeight="63.0" fitWidth="73.0" layoutX="140.0" layoutY="8.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../../../images/cadeado.png" />
+               </image>
+            </ImageView>
+            <PasswordField layoutX="64.0" layoutY="92.0" promptText="Senha" style="-fx-background-color: transparent; -fx-text-fill: gray;">
+               <cursor>
+                  <Cursor fx:constant="TEXT" />
+               </cursor>
+            </PasswordField>
+            <TextField layoutX="64.0" layoutY="66.0" promptText="Usuário" style="-fx-background-color: transparent; -fx-text-fill: gray;">
+               <cursor>
+                  <Cursor fx:constant="TEXT" />
+               </cursor>
+            </TextField>
+            <Button layoutX="64.0" layoutY="163.0" mnemonicParsing="false" prefHeight="27.0" prefWidth="198.0" style="-fx-background-color: transparent; -fx-border-color: black;" text="Login">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+            <Label layoutX="66.0" layoutY="127.0" prefHeight="15.0" prefWidth="97.0" text="Esqueci minha senha" textFill="#32b4ff" underline="true">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Label>
+            <Line endX="111.0" layoutX="150.0" layoutY="91.0" startX="-86.0" stroke="GREY" />
+            <Line endX="111.0" layoutX="150.0" layoutY="116.0" startX="-86.0" stroke="GREY" />
+            <Label layoutX="208.0" layoutY="128.0" prefHeight="15.0" prefWidth="57.0" text="Registre - se" textFill="#32b4ff" underline="true">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+   </children>
+</Pane>
